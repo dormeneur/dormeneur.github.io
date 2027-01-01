@@ -9,16 +9,15 @@ Welcome to my portfolio website! This site serves as a hub to showcase my skills
 ### Technologies Used
 
 - HTML5, CSS3, JavaScript, with no framework, dependencies or build step
-- WebGL2: one particle system, posed by a small forward-kinematics rig, that morphs between scenes as you scroll
+- WebGL for the night sky, water and lanterns; canvas for the two constellations
 
 ### Where things live
 
 - `index.html`: all content
 - `css/site.css`: styles and colours (edit the variables at the top)
-- `js/rig.js`: the figure and its poses (walk, handstand, wave)
-- `js/shapes.js`: the shapes it turns into (gem, hotel, network and so on)
-- `js/stage.js`: WebGL renderer
-- `js/main.js`: scroll scenes, project reel, interactions
+- `js/sky.js`: the sky, water and drifting lanterns
+- `js/constellations.js`: the two research star charts
+- `js/main.js`: scrolling, tapping the sky, the message form
 
 Run locally with `python3 -m http.server`, then open http://localhost:8000. Opening the file directly won't work because the scripts are ES modules.
 
