@@ -67,37 +67,6 @@ export function aggregator(n, r) {
   });
 }
 
-// RingZero: a star schema. One fact table, six dimensions.
-export function star(n, r) {
-  const E = [], rows = [];
-  const table = (c, w, h, k) => {
-    E.push(...boxEdges(c, w, h, .06));
-    for (let i = 1; i < k; i++) rows.push([[c[0] - w / 2, c[1] - h / 2 + i * h / k, c[2] + .03], [c[0] + w / 2, c[1] - h / 2 + i * h / k, c[2] + .03]]);
-  };
-  table([0, 0, 0], .56, .72, 9);
-  const links = [];
-  for (let i = 0; i < 6; i++) {
-    const q = i / 6 * TAU + Math.PI / 6, c = [1.02 * Math.cos(q), .82 * Math.sin(q), .35 * Math.sin(q * 2)];
-    table(c, .4, .34, 5); links.push([c, [0, 0, 0]], [c, [0, 0, 0]], [c, [0, 0, 0]]);
-  }
-  return fill(n, i => {
-    const m = i % 10;
-    if (m < 4) return [...onEdge(E, r, .008).slice(0, 3), -.45];
-    if (m < 7) return [...onEdge(rows, r, .006).slice(0, 3), -.22];
-    return onEdge(links, r, .014);
-  });
-}
-
-// GDG: a chain of blocks.
-export function blocks(n, r) {
-  const E = [], links = [], c = Array.from({ length: 6 }, (_, i) => [(i - 2.5) * .5, Math.sin(i * 1.05) * .36, Math.cos(i * 1.05) * .36]);
-  c.forEach((p, i) => { E.push(...boxEdges(p, .32, .32, .32), ...boxEdges(p, .14, .14, .14)); if (i) links.push([c[i - 1], p]); });
-  return fill(n, i => {
-    if (i % 10 < 8) { const e = onEdge(E, r, .008); e[3] = (e[0] * .4 + 1) % 1; return e; }
-    const e = onEdge(links, r, .03); return [e[0], e[1], e[2], -.6];
-  });
-}
-
 // QKD x GNN: a 50-node network with keys being routed across it.
 export function network(n, r) {
   const P = [];

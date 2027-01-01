@@ -15,14 +15,12 @@ const SCENES = {
   gem: ['gem', { off: [.47, 0], scale: .8, glow: 1, yaw: 0 }, null],
   hotel: ['hotel', { off: [.47, 0], scale: .84, glow: 1, yaw: 0 }, null],
   aggregator: ['aggregator', { off: [.47, 0], scale: .78, glow: 1, yaw: 0 }, null],
-  star: ['star', { off: [.47, 0], scale: .74, glow: 1, yaw: 0 }, null],
-  blocks: ['blocks', { off: [.47, 0], scale: .74, glow: 1, yaw: 0 }, null],
   field: ['field', { off: [0, 0], scale: 1, glow: .8, yaw: 0 }, { off: [0, 0], scale: 1, glow: .6, yaw: 0 }],
-  gait: ['body', { off: [.52, .06], scale: .8, glow: .6, yaw: -.12, ghost: .5 }, { off: [.3, .42], scale: .4, glow: .8, yaw: -.12, ghost: .5 }, { skeleton: 1 }],
-  network: ['network', { off: [.47, 0], scale: .8, glow: 1, yaw: 0 }, { off: [0, .44], scale: .42, glow: .9, yaw: 0 }],
+  gait: ['body', { off: [.52, .06], scale: .8, glow: .6, yaw: -.12, ghost: .5 }, { off: [.3, .54], scale: .34, glow: .8, yaw: -.12, ghost: .5 }, { skeleton: 1 }],
+  network: ['network', { off: [.47, 0], scale: .8, glow: 1, yaw: 0 }, { off: [0, .56], scale: .34, glow: .9, yaw: 0 }],
   wave: ['body', { off: [.52, -.02], scale: .92, glow: 1, yaw: 1.35, ghost: .25 }, { off: [.5, .42], scale: .42, glow: .9, yaw: 1.35, ghost: .25 }, { wave: 1 }],
 };
-const ROLE_NARROW = { off: [0, .5], scale: .36, glow: .9, yaw: 0 };
+const ROLE_NARROW = { off: [0, .58], scale: .31, glow: .9, yaw: 0 };
 
 let stage = null;
 try { stage = createStage($('#stage'), { small, still }); } catch (e) { console.warn('3D stage unavailable:', e.message); }
@@ -76,11 +74,12 @@ function stretch(t) {
 /* ---------- projects: vertical scroll drives the reel sideways ---------- */
 const reel = $('.reel'), track = $('.track'), plates = $$('.plate');
 let travel = 0;
+const PACE = .75; // vertical pixels scrolled per pixel of sideways travel
 const pinned = () => !narrow.matches && !still && innerHeight > 560;
 function layout() {
   document.documentElement.classList.toggle('pinned', pinned());
   travel = pinned() ? track.scrollWidth - innerWidth : 0;
-  reel.style.height = pinned() ? `${travel + innerHeight}px` : '';
+  reel.style.height = pinned() ? `${travel * PACE + innerHeight}px` : '';
   track.style.transform = '';
   measureName(); stage?.resize(); current = ''; pickScene();
 }
@@ -88,7 +87,7 @@ function moveReel() {
   if (!pinned()) return;
   const r = reel.getBoundingClientRect();
   if (r.top > innerHeight || r.bottom < 0) return;
-  const x = clamp(-r.top, 0, travel);
+  const x = clamp(-r.top / PACE, 0, travel);
   track.style.transform = `translate3d(${-x}px,0,0)`;
   for (const p of plates) {
     const d = clamp((p.offsetLeft + p.offsetWidth / 2 - x - innerWidth / 2) / innerWidth, -1, 1);
@@ -100,7 +99,7 @@ track.addEventListener('focusin', e => {
   reel.querySelector('.pin').scrollLeft = 0;
   if (!e.target.matches(':focus-visible')) return;
   const top = reel.getBoundingClientRect().top + scrollY;
-  scrollTo({ top: top + clamp(p.offsetLeft + p.offsetWidth / 2 - innerWidth / 2, 0, travel) });
+  scrollTo({ top: top + clamp(p.offsetLeft + p.offsetWidth / 2 - innerWidth / 2, 0, travel) * PACE });
 });
 
 /* ---------- handstand scrub ---------- */
