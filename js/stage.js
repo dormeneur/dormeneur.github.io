@@ -163,7 +163,7 @@ export function createStage(canvas, { small, still }) {
     },
     pointer(x, y) { s.mouseTo = [x, y]; if (s.mouse[0] > 5) s.mouse = [x, y]; s.push = Math.min(1, s.push + .12); s.lookTo = x; },
     shock(x, y) { if (!still) s.shock = [x, y, 0]; },
-    warm(i) { const k = ['gem', 'hotel', 'aggregator', 'star', 'blocks', 'network']; if (i < k.length) { shapeBuf(k[i]); return true; } return false; },
+    warm(i) { const k = ['gem', 'hotel', 'aggregator', 'network']; if (i < k.length) { shapeBuf(k[i]); return true; } return false; },
     frame(dt, scrollSpeed) {
       if (!still) { s.time += dt; s.phase += dt * (.5 + Math.min(1.1, scrollSpeed)) * (1 - s.wave); }
       const ease = still ? 1 : 1 - Math.exp(-dt * 3.2);
