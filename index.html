@@ -4,175 +4,128 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aditya Bharti, software developer</title>
-  <meta name="description" content="Software developer and final-year CS student at VIT Chennai. Mobile, backend and applied AI, plus research in gait-based deepfake detection.">
-  <meta name="theme-color" content="#02030b">
+  <meta name="description" content="Software developer and final-year CS student at VIT Chennai, building mobile apps, backends and applied AI.">
+  <meta name="theme-color" content="#03061a">
   <meta property="og:title" content="Aditya Bharti, software developer">
-  <meta property="og:description" content="Software developer and final-year CS student at VIT Chennai. Mobile, backend and applied AI, plus research in gait-based deepfake detection.">
+  <meta property="og:description" content="Software developer and final-year CS student at VIT Chennai, building mobile apps, backends and applied AI.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dormeneur.github.io/">
   <meta property="og:image" content="https://dormeneur.github.io/assets/img/social.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kodchasan-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script type="module" src="js/main.js"></script>
-  <noscript><style>.kick{height:auto}.kick .hold{position:static;height:auto}.beat{grid-area:auto;opacity:1;visibility:visible;transform:none;margin-bottom:3rem}</style></noscript>
 </head>
 <body>
   <a class="skip" href="#work">Skip to work</a>
-  <canvas id="stage" aria-hidden="true"></canvas>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="paper" cx=".5" cy="1" r="1.05"><stop offset="0" stop-color="#fff1bd"/><stop offset=".4" stop-color="#ffcd78"/><stop offset=".8" stop-color="#f79f49"/><stop offset="1" stop-color="#e47c33"/></radialGradient></svg>
 
-  <header class="bar">
-    <a class="me" href="#top">Aditya Bharti</a>
-    <nav aria-label="Main"><ul>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul></nav>
-  </header>
+  <nav class="bar" aria-label="Main">
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#hello">Say hi</a>
+  </nav>
 
   <main>
-    <section class="hero" id="top" data-scene="walk">
-      <h1 class="name" aria-label="Aditya Bharti"><span class="line" aria-hidden="true">Aditya</span><span class="line" aria-hidden="true">Bharti</span></h1>
-      <div class="intro over">
-        <p>Software developer. Final-year CS student at VIT Chennai. Open to internships, freelance work and collaborations.</p>
-        <nav aria-label="Profiles"><a href="https://github.com/dormeneur">GitHub</a><a href="https://linkedin.com/in/aadityabhartii">LinkedIn</a><a href="#resume">Resume</a></nav>
-      </div>
+    <section class="hero">
+      <p class="hi"><span lang="th">สวัสดี</span>, <span lang="hi">नमस्ते</span>, hello. I'm</p>
+      <h1>Aditya Bharti</h1>
+      <p class="line">I build apps, backends and AI that people actually use. Final-year computer science at VIT Chennai.</p>
+      <p class="hint">Tap the sky to let a lantern go.</p>
     </section>
 
-    <section class="kick" data-scene="kick">
-      <div class="hold over">
-        <div class="beat on">
-          <h2>I ship production software.</h2>
-          <p class="soft">Across mobile, backend and applied AI. That runs from a campus app with 1,280+ active users to an ERP and CRM I built end to end for a manufacturing company.</p>
-        </div>
-        <div class="beat">
-          <h2>I also spend a lot of time upside down.</h2>
-          <p class="soft">Outside of code I train calisthenics. Handstands have been my thing since I was a kid. <a href="https://instagram.com/ifnotadi">See them on Instagram</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="work over" id="work">
-      <h2>Work</h2>
-      <article class="role" data-scene="gem">
-        <p class="when">May 2026 – Jul 2026, Bangkok</p>
-        <h3><a href="https://sparklinggemsthailand.com/">Sparkling Gems</a></h3>
-        <p class="title">Software development engineer, enterprise systems (summer role)</p>
-        <p class="soft">Sole engineer on JMS, the ERP and CRM that replaced a jewelry workshop's legacy platform: inventory, purchasing, sales, job cards and double-entry accounting, delivered in 9 weeks.</p>
-        <p class="soft">FastAPI and PostgreSQL behind one Flutter codebase for Windows, Android and web, plus a local AI assistant with voice.</p>
-      </article>
-      <article class="role" data-scene="hotel">
-        <p class="when">Dec 2025 – Feb 2026, Chennai</p>
-        <h3><a href="https://www.globalintegra.com/">Integra Global Solutions</a></h3>
-        <p class="title">Software development engineer intern</p>
-        <p class="soft">Built Rooms.io, a mobile app running a live hotel's check-in and check-out, payments, staff attendance and worker management.</p>
-        <p class="soft">Added CCTV-based head counting that alerts staff when room occupancy deviates from the booking.</p>
-      </article>
-      <article class="role" data-scene="aggregator">
-        <p class="when">Oct 2025 – Apr 2026, Chennai</p>
-        <h3><a href="https://cestrum.tech/">Cestrum Technologies</a></h3>
-        <p class="title">App development intern, system design</p>
-        <p class="soft">Worked with the core team on high-level and low-level design for a multi-restaurant aggregation platform, translating product requirements into a scalable service and data architecture.</p>
-        <p class="soft">Proposed optimistic locking on order-state transitions to resolve concurrent orders competing for shared kitchen inventory.</p>
-      </article>
-      <p class="earlier soft">Before that: QA at RingZero Networks in Bangkok, and blockchain with Google Developer Group VIT. <a href="https://linkedin.com/in/aadityabhartii">Full history on LinkedIn</a>.</p>
-    </section>
-
-    <section class="projects over" id="projects" data-scene="field">
-      <div class="head"><h2>Projects</h2><p class="soft">Three to start with. <a href="https://github.com/dormeneur">Everything else is on GitHub</a>.</p></div>
-      <div class="reel"><div class="pin"><div class="track">
-          <article class="plate">
-            <div class="shot" style="--bg:#023059"><img loading="lazy" src="assets/img/vhelp.png" alt="V Help logo" width="1200" height="396"></div>
-            <div class="cap">
-              <div><h3>V Help</h3><p class="status">Ongoing</p></div>
-              <div>
-                <p class="what"><strong>College services and student utility app.</strong> Timetables, attendance, exams and grades from the college portal, next to campus services. 1,280+ active users.</p>
-                <p class="stack">Flutter, Firebase, Realtime DB, Cloud Functions</p>
-                <p class="links"><a href="https://app.vhelpcc.com" aria-label="V Help: Open the app">Open the app</a></p>
-              </div>
-            </div>
-          </article>
-          <article class="plate">
-            <div class="shot" style="--bg:#06080f"><img loading="lazy" src="assets/img/jarvis.png" alt="Jarvis logo" width="1200" height="1200" style="object-fit:cover"></div>
-            <div class="cap">
-              <div><h3>Jarvis</h3><p class="status">Ongoing</p></div>
-              <div>
-                <p class="what"><strong>Offline AI second brain, synced to your phone.</strong> Answers from your own notes and cites the file, without anything reaching a cloud model. Versioned sync for offline phones, and a desktop companion you can talk to.</p>
-                <p class="stack">Ollama, Tailscale, Python</p>
-                <p class="links"><a href="https://github.com/dormeneur/JARVIS" aria-label="Jarvis: GitHub">GitHub</a></p>
-              </div>
-            </div>
-          </article>
-          <article class="plate">
-            <div class="shot" style="--bg:#cc8222"><img loading="lazy" src="assets/img/queez.png" alt="Queez logo" width="1200" height="698"></div>
-            <div class="cap">
-              <div><h3>Queez</h3><p class="status">Collaboration</p></div>
-              <div>
-                <p class="what"><strong>AI-powered learning and live quiz platform.</strong> Live multiplayer quizzes over WebSockets, with AI-powered learning on top. Built together with friends.</p>
-                <p class="stack">Flutter, WebSockets, AI/ML, Firebase</p>
-                <p class="links"><a href="https://github.com/dormeneur/Queez" aria-label="Queez: GitHub">GitHub</a></p>
-              </div>
-            </div>
-          </article>
-      </div></div></div>
-    </section>
-
-    <section class="research over" id="research">
-      <h2>Research</h2>
-      <article class="study" data-scene="gait">
-        <h3>Catching deepfakes by the way people walk</h3>
-        <p class="soft">Swapping a face leaves the walk untouched. This model flags face-swapped video from how the person moves, and the paper is accepted at IEEE ISM 2026.</p>
-        <p class="figure"><b>94.95%</b> <span class="soft">ROC-AUC</span></p>
-        <figure class="trace">
-          <canvas aria-hidden="true"></canvas>
-          <figcaption>Knee flexion of the figure on this page, live: <i>left leg</i>, <i>right leg</i>.</figcaption>
-        </figure>
-        <p class="soft">Python, PyTorch, OpenCV, CNN</p>
-        <p class="links"><a href="https://github.com/dormeneur/DeepFake-Detection-Gait-Analysis">GitHub</a><a href="https://ieee-dataport.org/documents/deepfake-detection-using-gait-analysis">Dataset on IEEE DataPort</a></p>
-      </article>
-      <article class="study" data-scene="network">
-        <h3>Routing quantum keys with graph neural networks</h3>
-        <p class="soft">Optimizing quantum key distribution on a 50-node network, where six baselines sat near 0.50.</p>
-        <p class="figure"><b>0.80</b> <span class="soft">AUC-ROC, approximately</span></p>
-        <p class="soft">Python, PyTorch, GNN, quantum</p>
-        <p class="links"><a href="https://github.com/dormeneur/QKD_Optimisation_GNN_fork">GitHub</a></p>
-      </article>
-    </section>
-
-    <section class="about over" id="about" data-scene="field">
-      <figure><img loading="lazy" src="assets/img/aditya.jpeg" alt="Aditya sitting outdoors in a cap and black t-shirt, smiling off to the side" width="800" height="1067"></figure>
+    <section class="me" id="about">
+      <img src="assets/img/aditya.jpeg" alt="Aditya sitting outdoors in a cap and black t-shirt, smiling off to the side" width="800" height="1067" loading="lazy">
       <div>
-        <h2>About</h2>
-        <p class="lead">I like problems where the system has to be correct as well as impressive.</p>
-        <dl>
-          <div><dt>Languages</dt><dd>Python, Dart, TypeScript, Java, C/C++, SQL</dd></div>
-          <div><dt>AI and ML</dt><dd>PyTorch, OpenCV, CNNs and computer vision, RAG systems, vector DBs, LangChain</dd></div>
-          <div><dt>Frameworks, tools</dt><dd>Flutter, FastAPI, React, Node.js, PostgreSQL, Firebase, Supabase, Docker, AWS</dd></div>
-          <div><dt>Education</dt><dd>B.Tech in Computer Science and Engineering, VIT Chennai, 2023–2027. CGPA 8.61</dd></div>
-          <div><dt>I speak</dt><dd>English and Hindi fluently, Thai conversationally</dd></div>
-        </dl>
-        <div class="row" id="resume">
-          <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1piRTl0dw7cQWOTB5gMpdeGt2kQe9x3A4">Resume, Thailand version</a>
-          <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1y8SddS1SY37tiPVTdXX52OhmErGoGb0j">Resume, India version</a>
+        <h2>Nice to meet you.</h2>
+        <p>I like problems where the system has to be correct as well as impressive. Most days that means Flutter, FastAPI, PostgreSQL, Firebase and PyTorch.</p>
+        <p>Outside of code I train calisthenics. Handstands have been my thing since I was a kid, and you can <a href="https://instagram.com/ifnotadi">see what I'm up to on Instagram</a>.</p>
+        <div class="cv" id="resume">
+          <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1piRTl0dw7cQWOTB5gMpdeGt2kQe9x3A4">Resume, Thailand</a>
+          <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1y8SddS1SY37tiPVTdXX52OhmErGoGb0j">Resume, India</a>
         </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <h2>Where I've worked</h2>
+      <ol class="jobs">
+        <li>
+          <div><h3><a href="https://sparklinggemsthailand.com/">Sparkling Gems</a></h3><p class="when">Software development engineer<br>May to July 2026, Bangkok</p></div>
+          <p>I was the only engineer on JMS, the ERP and CRM that replaced a jewelry workshop's old system. Inventory, sales, job cards and accounting, delivered in 9 weeks, with a local AI assistant you can talk to.</p>
+        </li>
+        <li>
+          <div><h3><a href="https://www.globalintegra.com/">Integra Global Solutions</a></h3><p class="when">Software development engineer intern<br>December 2025 to February 2026, Chennai</p></div>
+          <p>I built Rooms.io, the app a live hotel runs on: check-ins, payments and staff attendance, plus CCTV head counts that flag a room when they don't match the booking.</p>
+        </li>
+        <li>
+          <div><h3><a href="https://cestrum.tech/">Cestrum Technologies</a></h3><p class="when">App development intern, system design<br>October 2025 to April 2026, Chennai</p></div>
+          <p>I helped the core team design a platform that brings many restaurants together, and proposed how to handle two orders competing for the same kitchen stock.</p>
+        </li>
+      </ol>
+      <p class="before soft">Before that, QA at RingZero Networks in Bangkok and blockchain with Google Developer Group VIT. <a href="https://linkedin.com/in/aadityabhartii">The rest is on LinkedIn</a>.</p>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>Things I've made</h2>
+      <div class="fleet">
+        <article class="lantern">
+          <svg viewBox="0 0 344 440" preserveAspectRatio="none" aria-hidden="true"><path d="M172 0C270 0 340 34 340 120C340 230 312 340 296 424Q172 446 48 424C32 340 4 230 4 120C4 34 74 0 172 0Z" fill="url(#paper)"/><path d="M172 1C112 40 96 260 122 433M172 1C232 40 248 260 222 433" fill="none" stroke="#a8501a" stroke-opacity=".22" stroke-width="2"/><ellipse cx="172" cy="427" rx="122" ry="10" fill="#fff6d2"/></svg>
+          <div class="in">
+            <h3>V Help</h3>
+            <p>Timetables, attendance, exams and grades for college students, all in one app. 1,280+ of them use it.</p>
+            <a href="https://app.vhelpcc.com" aria-label="V Help: Open the app">Open the app</a>
+          </div>
+        </article>
+        <article class="lantern">
+          <svg viewBox="0 0 344 440" preserveAspectRatio="none" aria-hidden="true"><path d="M172 0C270 0 340 34 340 120C340 230 312 340 296 424Q172 446 48 424C32 340 4 230 4 120C4 34 74 0 172 0Z" fill="url(#paper)"/><path d="M172 1C112 40 96 260 122 433M172 1C232 40 248 260 222 433" fill="none" stroke="#a8501a" stroke-opacity=".22" stroke-width="2"/><ellipse cx="172" cy="427" rx="122" ry="10" fill="#fff6d2"/></svg>
+          <div class="in">
+            <h3>Jarvis</h3>
+            <p>A second brain that works offline. It answers from your own notes, shows you which file, and never sends them to a cloud model.</p>
+            <a href="https://github.com/dormeneur/JARVIS" aria-label="Jarvis: See the code">See the code</a>
+          </div>
+        </article>
+        <article class="lantern">
+          <svg viewBox="0 0 344 440" preserveAspectRatio="none" aria-hidden="true"><path d="M172 0C270 0 340 34 340 120C340 230 312 340 296 424Q172 446 48 424C32 340 4 230 4 120C4 34 74 0 172 0Z" fill="url(#paper)"/><path d="M172 1C112 40 96 260 122 433M172 1C232 40 248 260 222 433" fill="none" stroke="#a8501a" stroke-opacity=".22" stroke-width="2"/><ellipse cx="172" cy="427" rx="122" ry="10" fill="#fff6d2"/></svg>
+          <div class="in">
+            <h3>Queez</h3>
+            <p>Live multiplayer quizzes with AI-powered learning on top. Built together with friends.</p>
+            <a href="https://github.com/dormeneur/Queez" aria-label="Queez: See the code">See the code</a>
+          </div>
+        </article>
+      </div>
+      <p class="rest"><a href="https://github.com/dormeneur">More on GitHub</a></p>
+    </section>
+
+    <section class="research" id="research">
+      <h2>And some research</h2>
+      <div class="charts">
+        <article>
+          <canvas data-chart="walk" role="img" aria-label="A constellation in the shape of a person walking"></canvas>
+          <h3>Spotting deepfakes by how people walk</h3>
+          <p class="soft">Swap someone's face and they still walk like themselves. This model catches that with <strong>94.95% ROC-AUC</strong>, and the paper is accepted at IEEE ISM 2026.</p>
+          <p><a href="https://github.com/dormeneur/DeepFake-Detection-Gait-Analysis">Code</a> and <a href="https://ieee-dataport.org/documents/deepfake-detection-using-gait-analysis">dataset</a></p>
+        </article>
+        <article>
+          <canvas data-chart="net" role="img" aria-label="A constellation of 50 connected stars with a light travelling between them"></canvas>
+          <h3>Finding a path for quantum keys</h3>
+          <p class="soft">A graph neural network that routes quantum keys across 50 nodes. It scores about <strong>0.80 AUC-ROC</strong>, where six baselines sat near 0.50.</p>
+          <p><a href="https://github.com/dormeneur/QKD_Optimisation_GNN_fork">Code</a></p>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="contact" id="contact" data-scene="wave">
-    <h2>Say<br>hello</h2>
-    <div class="over">
-      <p class="lead">Hiring, collaborating, or sitting on an idea? Write to me.</p>
-      <a class="mail" href="mailto:work.adityabharti@gmail.com">work.adityabharti@gmail.com</a>
-      <div class="row"><button class="copy" type="button" data-email="work.adityabharti@gmail.com">Copy email address</button><span class="copied" role="status"></span></div>
-    </div>
-    <div class="foot over">
-      <span>© <span class="year">2027</span> Aditya Bharti</span>
-      <div><a href="https://github.com/dormeneur">GitHub</a><a href="https://linkedin.com/in/aadityabhartii">LinkedIn</a><a href="https://instagram.com/ifnotadi">Instagram</a><a href="https://adityabharti.pages.dev">Main portfolio</a></div>
-    </div>
+  <footer class="end" id="hello">
+    <h2>Send me a light</h2>
+    <p>A job, an idea, or just a hello. I'm open to internships, freelance work and making things together.</p>
+    <form class="note" data-email="work.adityabharti@gmail.com">
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" placeholder="Write something nice" required></textarea>
+      <button type="submit">Let it go</button>
+    </form>
+    <p class="mail soft">This opens in your email app. Or write to <a href="mailto:work.adityabharti@gmail.com">work.adityabharti@gmail.com</a> <button class="copy" type="button">copy</button> <span class="said" role="status"></span></p>
+    <div class="foot"><span>© <span class="year">2027</span> Aditya Bharti</span><a href="https://github.com/dormeneur">GitHub</a><a href="https://linkedin.com/in/aadityabhartii">LinkedIn</a><a href="https://instagram.com/ifnotadi">Instagram</a></div>
   </footer>
 </body>
 </html>
